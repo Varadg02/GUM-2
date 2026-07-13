@@ -7,10 +7,14 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Moraj Ganesh Utsav Mandal</title>
-    <script type="module" crossorigin src="/assets/index-C1b3CYUW.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Di7vCqYN.css">
-  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+  </head>
   <body>
     <div id="root"></div>
+    
+    <!-- Added type="module" to fix the Vite build error for the Service Worker -->
+    <script type="module" src="/registerSW.js"></script>
+    
+    <!-- Correctly pointing to the source entry point -->
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
